@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": "nucleo-h7",
+      "name": "NUCLEO-H7",
+      "mcu": "STM32H7",
+      "uartNote": "VCP sur USART3 (PD8/PD9) · BOOT0=1 + Reset avant flash",
+      "demos": [
+        {
+          "id": "led-control",
+          "name": "Contrôle LED & Blinky",
+          "description": "Pilotage LED (ON/OFF/TOGGLE), Blinky réglable et lecture infos MCU.",
+          "binPath": "boards/nucleo-h7/led-control/firmware.bin",
+          "startAddress": "0x08000000",
+          "ui": {
+            "appName": "H7 · Contrôle LED",
+            "badge": "STM32H7",
+            "baudRate": 115200,
+            "widgets": [
+              {
+                "id": "led_row",
+                "type": "button_row",
+                "label": "LED Utilisateur",
+                "buttons": [
+                  { "label": "ON", "command": "LED ON", "style": "success" },
+                  { "label": "OFF", "command": "LED OFF", "style": "outlined" },
+                  { "label": "TOGGLE", "command": "LED TOGGLE", "style": "tonal" }
+                ]
+              },
+              {
+                "id": "blink",
+                "type": "slider",
+                "label": "Période Blinky",
+                "command": "BLINK %d",
+                "min": 50,
+                "max": 2000,
+                "step": 50,
+                "default": 250,
+                "unit": "ms"
+              },
+              {
+                "id": "presets",
+                "type": "button_row",
+                "label": "Raccourcis Blinky",
+                "buttons": [
+                  { "label": "100ms", "command": "BLINK 100", "style": "outlined" },
+                  { "label": "250ms", "command": "BLINK 250", "style": "outlined" },
+                  { "label": "500ms", "command": "BLINK 500", "style": "outlined" },
+                  { "label": "1 s", "command": "BLINK 1000", "style": "outlined" }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
