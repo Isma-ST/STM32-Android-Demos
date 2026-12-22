@@ -2,26 +2,26 @@
   "version": 1,
   "boards": [
     {
-      "id": "nucleo-h7",
-      "name": "NUCLEO-H7",
-      "mcu": "STM32H7",
-      "uartNote": "VCP sur USART3 (PD8/PD9) · BOOT0=1 + Reset avant flash",
+      "id": "nucleo-h5e5zj",
+      "name": "NUCLEO-H5E5ZJ",
+      "mcu": "STM32H5E5ZJ",
+      "uartNote": "VCP USART3 · Auto-BOOT logiciel actif (ou BOOT0=1 + Reset)",
       "demos": [
         {
           "id": "led-control",
           "name": "Contrôle LED & Blinky",
-          "description": "Pilotage LED (ON/OFF/TOGGLE), Blinky réglable et lecture infos MCU.",
-          "binPath": "boards/nucleo-h7/led-control/firmware.bin",
+          "description": "Pilotage LED verte (ON/OFF/TOGGLE), Blinky réglable et infos MCU.",
+          "binPath": "boards/nucleo-h5e5zj/led-control/firmware.bin",
           "startAddress": "0x08000000",
           "ui": {
-            "appName": "H7 · Contrôle LED",
-            "badge": "STM32H7",
+            "appName": "H5E5ZJ · Contrôle LED",
+            "badge": "STM32H5E5ZJ",
             "baudRate": 115200,
             "widgets": [
               {
                 "id": "led_row",
                 "type": "button_row",
-                "label": "LED Utilisateur",
+                "label": "LED Verte (GREEN)",
                 "buttons": [
                   { "label": "ON", "command": "LED ON", "style": "success" },
                   { "label": "OFF", "command": "LED OFF", "style": "outlined" },
